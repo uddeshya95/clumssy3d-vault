@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>clumssy3d — Free 3D &amp; Game Art Resource Vault</title>
+  <style>
+    :root {
+      --bg: #0c0e12;
+      --card: #151820;
+      --card-hover: #1c202b;
+      --border: #262b38;
+      --gold: #ffd466;
+      --gold-soft: rgba(255, 212, 102, 0.14);
+      --text: #f3f5f8;
+      --muted: #9aa3b2;
+      --green: #4ade80;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: radial-gradient(circle at top, #1f1a12 0%, var(--bg) 42%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 28px 16px 64px;
+      line-height: 1.45;
+    }
+    .wrap { max-width: 560px; margin: 0 auto; }
+    .hero { text-align: center; margin-bottom: 24px; }
+    .avatar {
+      width: 84px; height: 84px; border-radius: 50%; margin: 0 auto 12px;
+      background: linear-gradient(135deg, #ffd466, #d97706);
+      display: grid; place-items: center; font-weight: 800; font-size: 26px; color: #0c0e12;
+      box-shadow: 0 0 32px rgba(255, 212, 102, 0.25);
+    }
+    h1 { font-size: 24px; letter-spacing: -0.02em; }
+    .handle { color: var(--gold); font-weight: 600; font-size: 14px; margin: 2px 0 8px; }
+    .bio { color: var(--muted); font-size: 14px; max-width: 440px; margin: 0 auto; }
+    .pills { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 12px; }
+    .pill {
+      font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+      background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(255, 212, 102, 0.25);
+    }
+    .cta-bar { display: flex; gap: 8px; justify-content: center; margin-top: 16px; }
+    .btn-primary {
+      background: var(--gold); color: #0c0e12; text-decoration: none; font-weight: 700;
+      padding: 10px 18px; border-radius: 10px; font-size: 14px; transition: transform .15s;
+    }
+    .btn-primary:hover { transform: translateY(-1px); }
+    .btn-ghost {
+      border: 1px solid var(--border); color: var(--text); text-decoration: none;
+      padding: 10px 16px; border-radius: 10px; font-size: 14px; background: var(--card);
+    }
+    .search-box { margin: 22px 0 12px; }
+    input[type="search"] {
+      width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text); font-size: 14px; outline: none;
+    }
+    input[type="search"]:focus { border-color: var(--gold); }
+    .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+    .tab {
+      border: 1px solid var(--border); background: var(--card); color: var(--muted);
+      padding: 6px 12px; border-radius: 999px; font-size: 12px; cursor: pointer; font-weight: 600;
+    }
+    .tab.active { background: var(--gold); color: #0c0e12; border-color: var(--gold); }
+    h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 18px 0 8px; }
+    .list { display: grid; gap: 10px; }
+    .item {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px 16px; text-decoration: none; color: inherit; transition: border-color .15s, background .15s;
+    }
+    .item:hover { background: var(--card-hover); border-color: rgba(255, 212, 102, 0.5); }
+    .item-title { font-weight: 700; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+    .badge {
+      font-size: 10px; padding: 2px 7px; border-radius: 6px; font-weight: 700;
+      background: rgba(74, 222, 128, 0.14); color: var(--green);
+    }
+    .kw {
+      font-size: 10px; padding: 2px 7px; border-radius: 6px; font-weight: 700;
+      background: var(--gold-soft); color: var(--gold);
+    }
+    .item-desc { color: var(--muted); font-size: 12.5px; margin-top: 3px; }
+    .arrow { color: var(--gold); font-size: 18px; flex-shrink: 0; }
+    .footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 36px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="avatar">C3D</div>
+      <h1>Uddeshya · 3D Game Art &amp; AI</h1>
+      <div class="handle">@clumssy3d</div>
+      <p class="bio">AAA-pipeline 3D tips, free PBR resources &amp; AI workflows. Every link I mention in Reels — organized in one place.</p>
+      <div class="pills">
+        <span class="pill">Maya</span><span class="pill">ZBrush</span><span class="pill">Substance</span>
+        <span class="pill">Marmoset</span><span class="pill">Unreal</span>
+      </div>
+      <div class="cta-bar">
+        <a class="btn-primary" href="https://www.instagram.com/clumssy3d/" target="_blank" rel="noopener">Follow on Instagram</a>
+        <a class="btn-ghost" href="#vault">Browse Free Vault</a>
+      </div>
+    </div>
+
+    <div id="vault" class="search-box">
+      <input id="q" type="search" placeholder="Search tools, PBR, HDRIs, AI, Mixamo, keyword..." />
+    </div>
+    <div class="filters" id="filters">
+      <button class="tab active" data-cat="all">All</button>
+      <button class="tab" data-cat="pbr">PBR &amp; HDRIs</button>
+      <button class="tab" data-cat="sites">Websites</button>
+      <button class="tab" data-cat="ai">AI &amp; 3D</button>
+      <button class="tab" data-cat="learn">Learn</button>
+      <button class="tab" data-cat="gigs">Freelance</button>
+    </div>
+
+    <div id="container" class="list"></div>
+
+    <p class="footer">Curated by <strong>@clumssy3d</strong> · New Reels every Mon · Wed · Fri · Sun</p>
+  </div>
+
+  <script>
+    const RESOURCES = [
+      { cat: 'pbr', kw: 'PBR', badge: 'FREE', name: 'ambientCG', desc: '2,000+ seamless CC0 PBR textures, materials & HDRIs — commercial OK.', url: 'https://ambientcg.com/' },
+      { cat: 'pbr', kw: 'PBR', badge: 'FREE', name: 'physicallybased.info', desc: 'Exact real-world albedo, roughness, metallic & IOR values. Stop guessing!', url: 'https://physicallybased.info/' },
+      { cat: 'pbr', kw: 'LIGHT', badge: 'FREE', name: 'Poly Haven', desc: 'Studio & outdoor CC0 HDRIs, textures & 3D assets to fix flat lighting.', url: 'https://polyhaven.com/' },
+      { cat: 'pbr', kw: 'TOOLS', badge: 'OSS', name: 'Material Maker', desc: 'Open-source node-based procedural PBR textures (free Designer workflow).', url: 'https://www.materialmaker.org/' },
+      { cat: 'pbr', kw: 'NEWS', badge: 'FAB', name: 'Fab (Quixel Megascans)', desc: 'Real-world photogrammetry 3D scans for Unreal & game environments.', url: 'https://www.fab.com/' },
+
+      { cat: 'sites', kw: 'LIST', badge: 'FREE', name: '80 Level (80.lv)', desc: 'Daily AAA studio breakdowns, prop pipelines & game-art insights.', url: 'https://80.lv/' },
+      { cat: 'sites', kw: 'LIST', badge: 'FREE', name: 'ArtStation Magazine', desc: 'Free deep-dives on texturing, lighting, topology & portfolios.', url: 'https://www.artstation.com/magazine' },
+      { cat: 'sites', kw: 'LIST', badge: 'FREE', name: 'Mixamo (Adobe)', desc: 'Free auto-rigging & motion-capture animations for Unreal/Unity.', url: 'https://www.mixamo.com/' },
+      { cat: 'sites', kw: 'TOOLS', badge: 'FREE', name: 'Sketchfab', desc: 'Inspect real-time wireframes, UVs & PBR topology right in your browser.', url: 'https://sketchfab.com/' },
+      { cat: 'sites', kw: 'TOOLS', badge: 'NEWS', name: 'CG Channel', desc: 'Daily VFX, 3D software releases & free plugin roundups.', url: 'https://www.cgchannel.com/' },
+
+      { cat: 'ai', kw: 'WORKFLOW', badge: 'AI 3D', name: 'Tripo AI', desc: 'Fast text/image-to-3D base meshes (pair with ZRemesh + Substance bake).', url: 'https://www.tripo3d.ai/' },
+      { cat: 'ai', kw: 'WORKFLOW', badge: 'AI 3D', name: 'Meshy', desc: 'AI 3D generator with quad retopo options for quick blockouts.', url: 'https://www.meshy.ai/' },
+      { cat: 'ai', kw: 'AI', badge: 'GAME', name: 'Ludo AI', desc: 'Game concepting, GDD assistance, 2D sprites & ideation.', url: 'https://ludo.ai/' },
+      { cat: 'ai', kw: 'REPO', badge: 'GITHUB', name: 'Blender MCP Repos (GitHub)', desc: 'Open-source bridges connecting AI coding agents to 3D viewports.', url: 'https://github.com/search?q=blender+mcp&type=repositories' },
+      { cat: 'ai', kw: 'FREE', badge: 'OSS', name: 'Blender', desc: 'Free open-source 3D suite — great companion to Maya & ZBrush.', url: 'https://www.blender.org/' },
+
+      { cat: 'learn', kw: 'LEARN', badge: 'YT', name: 'Grant Abbitt', desc: 'Beginner-friendly 3D & stylized game-art fundamentals.', url: 'https://www.youtube.com/@grabbitt' },
+      { cat: 'learn', kw: 'LEARN', badge: 'YT', name: 'Josh Gambrell', desc: 'Hard-surface modeling & clean topology thinking.', url: 'https://www.youtube.com/@JoshGambrell' },
+      { cat: 'learn', kw: 'LEARN', badge: 'YT', name: 'Blender Guru', desc: 'Lighting, realism & composition fundamentals.', url: 'https://www.youtube.com/@blenderguru' },
+      { cat: 'learn', kw: 'LEARN', badge: 'YT', name: 'Ryan King Art', desc: 'Procedural materials & shader breakdowns.', url: 'https://www.youtube.com/@RyanKingArt' },
+      { cat: 'learn', kw: 'LEARN', badge: 'YT', name: 'Polygon Runway', desc: 'Stylized environments & clean presentation.', url: 'https://www.youtube.com/@polygonrunway' },
+      { cat: 'learn', kw: 'LEARN', badge: 'AAA', name: 'GDC Talks', desc: 'Free studio-level talks on art direction, shaders & game feel.', url: 'https://www.youtube.com/@Gdconf' },
+
+      { cat: 'gigs', kw: 'GIGS', badge: 'JOBS', name: 'ArtStation Jobs & Portfolio', desc: 'Industry-standard 3D portfolio & studio jobs board.', url: 'https://www.artstation.com/' },
+      { cat: 'gigs', kw: 'GIGS', badge: 'WORK', name: 'Upwork', desc: 'Filter narrow AAA skills: ZBrush prop, Unreal environment, Substance.', url: 'https://www.upwork.com/' },
+      { cat: 'gigs', kw: 'GIGS', badge: 'SELL', name: 'CGTrader', desc: 'Sell clean game-ready props, smart materials & modular kits.', url: 'https://www.cgtrader.com/' },
+      { cat: 'gigs', kw: 'GIGS', badge: 'WORK', name: 'Behance', desc: 'Extra visibility for stylized 3D & product visualization gigs.', url: 'https://www.behance.net/' }
+    ];
+
+    let activeCat = 'all';
+    const container = document.getElementById('container');
+    const qInput = document.getElementById('q');
+
+    function render() {
+      const q = qInput.value.trim().toLowerCase();
+      const filtered = RESOURCES.filter(r =>
+        (activeCat === 'all' || r.cat === activeCat) &&
+        (!q || (r.name + ' ' + r.desc + ' ' + r.kw + ' ' + r.badge).toLowerCase().includes(q))
+      );
+      container.innerHTML = filtered.length ? filtered.map(r => `
+        <a class="item" href="${r.url}" target="_blank" rel="noopener">
+          <div>
+            <div class="item-title">${r.name} <span class="badge">${r.badge}</span> <span class="kw">${r.kw}</span></div>
+            <div class="item-desc">${r.desc}</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+      `).join('') : '<p style="color:#9aa3b2;text-align:center;padding:20px;">No resources match that search.</p>';
+    }
+
+    document.getElementById('filters').addEventListener('click', e => {
+      if (!e.target.classList.contains('tab')) return;
+      document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+      e.target.classList.add('active');
+      activeCat = e.target.dataset.cat;
+      render();
+    });
+    qInput.addEventListener('input', render);
+    render();
+  </script>
+</body>
+</html>
